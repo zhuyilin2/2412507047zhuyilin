@@ -1,0 +1,17 @@
+{
+  "name": "blockchaindemo",
+  "version": "1.0.0",
+  "description": "区块链P2P与工作量证明教学演示",
+  "main": "index.js",
+  "scripts": {
+    "start": "node ./index.js",
+    "cli": "node ./cli.js",
+    "test": "node ./test-blockchain.js && node ./test-messages.js && node ./test-p2p.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "crypto-js": "^4.2.0",
+    "express": "^5.3.0",
+    "ws": "^8.23.0"
+  }
+}
